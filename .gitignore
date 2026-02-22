@@ -1,0 +1,65 @@
+# ========================
+# Laravel
+# ========================
+
+/vendor/
+/node_modules/
+
+# Environment files
+.env
+.env.backup
+.env.production
+.env.local
+
+# Laravel storage
+/storage/*.key
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/logs/*
+
+# Bootstrap cache
+/bootstrap/cache/*.php
+
+# Public storage (symlink target)
+public/storage
+
+# Homestead / Vagrant
+Homestead.yaml
+Homestead.json
+/.vagrant
+
+# ========================
+# Node / Frontend
+# ========================
+
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
+/public/hot
+
+# ========================
+# OS files
+# ========================
+
+.DS_Store
+Thumbs.db
+
+# ========================
+# IDE / Editor
+# ========================
+
+.vscode/
+.idea/
+
+# ========================
+# Testing
+# ========================
+
+.phpunit.result.cache
+
+# ========================
+# Misc
+# ========================
+
+*.log
